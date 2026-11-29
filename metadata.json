@@ -1,0 +1,6 @@
+{
+  "name": "Grocery List",
+  "description": "Organize supermarket items by department, custom categories, saved auto-detect words, multi-device instant sync, and JSON backup export/import.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
